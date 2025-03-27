@@ -1,6 +1,6 @@
 # Welcome to the CS690-FinalProject-Sniffr wiki!
 
-## Scenario
+### Scenario
 
 ------------------------------------------------------------------------------------------------------------------
 A Day in the Life of Ben
