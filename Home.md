@@ -1,6 +1,6 @@
 # Welcome to the CS690-FinalProject-Sniffr wiki!
 
-### Scenario
+## Scenario
 
 ------------------------------------------------------------------------------------------------------------------
 A Day in the Life of Ben
@@ -40,7 +40,7 @@ Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising t
 
 ------------------------------------------------------------------------------------------------------------------
 
-### Business Requirement
+## Business Requirement
 The business requirement is to create a program so that a user can track a dog's essential needs, such as a list of medications and when to administer them, viewing vet/vaccination records, and keeping track of to-do's (ordering treats, toys, food).
 
 
@@ -62,6 +62,9 @@ The business requirement is to create a program so that a user can track a dog's
   - [NFR3: Performance- The system should respond quickly to the user's actions](https://github.com/andrewmyton/CS690-FinalProject-Sniffr/issues/8)
 
 
+------------------------------------------------------------------------------------------------------------------
 
 
+## Constraints
 
+- Use dotnet version 8 and produce a console project as the user interface.
