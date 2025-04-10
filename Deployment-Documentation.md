@@ -1,1 +1,1 @@
-example
+This document is intended for semi-technical persons to run and maintain the application. 
