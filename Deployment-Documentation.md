@@ -6,8 +6,8 @@ _This document is intended for semi-technical persons to run and maintain the ap
 * Unzip it into a local folder
 
 
-## **Running the application
+## **Running the application**
 * Install .NET runtime
 * Navigate to the unzipped location
 * Run the following command in the terminal:
-   * dotnet  
+   * dotnet Sniffer.dll
