@@ -8,6 +8,6 @@ _This document is intended for semi-technical persons to run and maintain the ap
 
 ## **Running the application**
 * Install .NET runtime
-* Navigate to the unzipped location
+* Navigate to the unzipped location via your terminal or shell
 * Run the following command in the terminal:
    * dotnet sniffr.dll
