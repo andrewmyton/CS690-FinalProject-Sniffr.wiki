@@ -2,7 +2,7 @@ _This document is intended for semi-technical persons to run and maintain the ap
 
 ## **Download the executable**
 * Go to the latest release located at: 
-* Download the executable called: 
+* Download the file called: Sniffr.zip
 * Unzip it into a local folder
 
 
@@ -10,4 +10,4 @@ _This document is intended for semi-technical persons to run and maintain the ap
 * Install .NET runtime
 * Navigate to the unzipped location
 * Run the following command in the terminal:
-   * dotnet Sniffer.dll
+   * dotnet Sniffr.dll
