@@ -1,7 +1,7 @@
 _This document is intended for semi-technical persons to run and maintain the application._
 
 ## **Download the executable**
-* To download the latest release, click [here](https://github.com/andrewmyton/CS690-FinalProject-Sniffr/releases/download/v3.0.0/Sniffr.zip)
+* To download the latest release, click [here](https://github.com/andrewmyton/CS690-FinalProject-Sniffr/releases/tag/v3.0.1)
 * Download the file called: Sniffr.zip
 * Unzip it into a local folder
 
